@@ -1,0 +1,3 @@
+# Allow vendor_hal_usb_qti to read the panel brightness node
+r_dir_file(vendor_hal_usb_qti, vendor_sysfs_graphics)
+allow vendor_hal_usb_qti sysfs_udc:dir search;
