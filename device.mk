@@ -343,6 +343,9 @@ PRODUCT_PACKAGES += \
     android.hardware.sensors@1.0-impl-xiaomi \
     android.hardware.sensors@1.0-service
 
+# Sepolicy
+PRODUCT_SELINUX_TREBLE_LABELING_TRACKING_LIST_FILE := $(LOCAL_PATH)/sepolicy/treble_labeling_tracking_list.yaml
+
 # Shipping API level
 PRODUCT_SHIPPING_API_LEVEL := 31
 

@@ -1,0 +1,6 @@
+# Violations which come from the platform and are allowed by the SELinux Treble
+# labeling tests, see system/sepolicy/tests/treble_labeling_tests.md
+coredomain_in_vendor:
+  # QTI test domain from device/qcom/sepolicy_vndr-legacy-um, it only exists on
+  # userdebug and eng builds
+  - domain: mst_test_app
