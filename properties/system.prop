@@ -1,3 +1,6 @@
+# Aconfig
+ro.aconfigd.boot_file_copy_fsync_enabled=on
+
 # Camera
 camera.disable_zsl_mode=true
 camera.sat.enabled=1
