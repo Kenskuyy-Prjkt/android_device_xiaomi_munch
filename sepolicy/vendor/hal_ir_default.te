@@ -1,0 +1,2 @@
+# Allow hal_ir_default to access the IR devices
+allow hal_ir_default lirc_device:chr_file rw_file_perms;
