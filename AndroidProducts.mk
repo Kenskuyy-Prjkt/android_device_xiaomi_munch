@@ -6,3 +6,8 @@
 
 PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/miku_munch.mk
+
+COMMON_LUNCH_CHOICES := \
+    miku_munch-cp4a-user \
+    miku_munch-cp4a-userdebug \
+    miku_munch-cp4a-eng

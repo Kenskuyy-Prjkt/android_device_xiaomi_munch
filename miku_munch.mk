@@ -10,6 +10,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
 # Miku UI
 MIKU_GAPPS ?= true
+MIKU_MASTER := Kenskuyy
 TARGET_MIKU_BUILD_VARIANT := UNOFFICIAL
 
 $(call inherit-product, vendor/miku/build/product/miku_product_phone.mk)
