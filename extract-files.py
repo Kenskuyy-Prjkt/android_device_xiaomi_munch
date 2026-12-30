@@ -23,6 +23,9 @@ blob_fixups: blob_fixups_user_type = {
     'system_ext/lib64/libwfdservice.so': blob_fixup()
         .replace_needed('android.media.audio.common.types-V4-cpp.so', 'android.media.audio.common.types-V6-cpp.so')
         .replace_needed('android.media.audio.common.types-V5-cpp.so', 'android.media.audio.common.types-V6-cpp.so'),
+    # ComponentStore needs 112 bytes on Android 17, the blob allocates 100
+    'vendor/bin/hw/vendor.qti.media.c2@1.0-service': blob_fixup()
+        .binary_regex_replace(b'\x64\x20\x00\xF0\x4E\xE9', b'\x80\x20\x00\xF0\x4E\xE9'),
     'vendor/etc/init/init.batterysecret.rc': blob_fixup()
         .regex_replace('.*seclabel u:r:batterysecret:s0\n', ''),
     'vendor/etc/init/init.mi_thermald.rc': blob_fixup()
