@@ -18,6 +18,9 @@ from extract_utils.fixups_lib import (
 )
 
 blob_fixups: blob_fixups_user_type = {
+    # ComponentStore outgrew the 100 bytes the blob allocates, use 128
+    'vendor/bin/hw/vendor.qti.media.c2@1.0-service': blob_fixup()
+        .binary_regex_replace(b'\x64\x20\x00\xF0\x4E\xE9', b'\x80\x20\x00\xF0\x4E\xE9'),
     'vendor/etc/init/init.batterysecret.rc': blob_fixup()
         .regex_replace('.*seclabel u:r:batterysecret:s0\n', ''),
     'vendor/etc/init/init.mi_thermald.rc': blob_fixup()
